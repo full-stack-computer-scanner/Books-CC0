@@ -16,6 +16,10 @@ Free books by **Keith Charles Johnson**, released into the public domain under [
 - [101 Software Engineering Concepts](101%20Software%20Engineering%20Concepts%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [101 Symbolic Logic Concepts](101%20Symbolic%20Logic%20Concepts%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [365 Personal Computer Factoids](365%20Personal%20Computer%20Factoids%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
+- [Full Stack Computer Scanner 104 PRO — User Guide (English, November 2026)](full-stack-computer-scanner/FSCS_104_PRO_User_Guide_English_November_2026.pdf)
+- [Full Stack Computer Scanner 104 PRO — Guía de usuario (Español, noviembre de 2026)](full-stack-computer-scanner/FSCS_104_PRO_User_Guide_Spanish_November_2026.pdf)
+- [Full Stack Computer Scanner 104 PRO — Guide de l'utilisateur (Français, novembre 2026)](full-stack-computer-scanner/FSCS_104_PRO_User_Guide_French_November_2026.pdf)
+- [Full Stack Computer Scanner 104 PRO — Guia do Usuário (Português, novembro de 2026)](full-stack-computer-scanner/FSCS_104_PRO_User_Guide_Portuguese_November_2026.pdf)
 
 ## Human-Centered-Books
 
