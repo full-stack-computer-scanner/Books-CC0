@@ -2,11 +2,9 @@
 
 Free books by **Keith Charles Johnson**, released into the public domain under [CC0 1.0 Universal](LICENSE). You may read, copy, share, print and redistribute them freely, with no permission needed.
 
-More of my books are on archive.org (search "Keith Charles Johnson").
-
 ---
 
-## Technology-Centric
+## Technology-Centered-Books
 
 - [101 AI Factoids](101%20AI%20Factoids%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [101 Computer Programming Concepts](101%20Computer%20Programming%20Concepts%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
@@ -19,11 +17,12 @@ More of my books are on archive.org (search "Keith Charles Johnson").
 - [101 Symbolic Logic Concepts](101%20Symbolic%20Logic%20Concepts%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [365 Personal Computer Factoids](365%20Personal%20Computer%20Factoids%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 
-## Human-Centric
+## Human-Centered-Books
 
 - [101 Auspicious Adjectives](101%20Auspicious%20Adjectives%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [101 Auspicious Adverbs](101%20Auspicious%20Adverbs%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [101 Auspicious Minds](101%20Auspicious%20Minds%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
+- [111 AUM Meditations](111%20AUM%20Meditations%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [365 Limitless Verbs](365%20Limitless%20Verbs%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [365 OM Meditations](365%20OM%20Meditations%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [365 Stellar Soft Skills](365%20Stellar%20Soft%20Skills%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
@@ -31,6 +30,7 @@ More of my books are on archive.org (search "Keith Charles Johnson").
 - [The OM Pocket Guide](The%20OM%20Pocket%20Guide%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [The Sayings of Buddha](The%20Sayings%20of%20Buddha%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [The Sayings of Mandukya](The%20Sayings%20of%20Mandukya%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
+- [The Sayings of Plato](The%20Sayings%20of%20Plato%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [The Sayings of Yeshua](The%20Sayings%20of%20Yeshua%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [The Voice of Stillness](The%20Voice%20of%20Stillness%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 
@@ -38,4 +38,14 @@ More of my books are on archive.org (search "Keith Charles Johnson").
 
 ## Contact
 
-Questions or comments from readers are welcome: keithjohnson.technicalwriter@gmail.com
+Questions or comments from readers are welcome: fullstackcomputerscanner@gmail.com
+
+## Support
+
+These books are free and always will be. If you'd like to support my work, donations are most welcome.
+
+Thank you in advance. Best Regards to you and yours, Keith 
+
+**Bitcoin (BTC):** `bc1qz259yr4q89r0669zm9mrvs2trkyw0z4kazzx0n`
+
+---
