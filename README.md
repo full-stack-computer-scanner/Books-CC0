@@ -1,6 +1,8 @@
 # Books-CC0
 
-Free books by **Keith Charles Johnson**, released into the public domain under [CC0 1.0 Universal](LICENSE). You may read, copy, share, print and redistribute them freely, with no permission needed.
+Free books by **Keith Charles Johnson**, released into the public domain under [CC0 1.0 Universal](LICENSE). 
+
+You may read, copy, share, print and redistribute them freely, with no permission needed. Happy reading!
 
 ---
 
@@ -40,15 +42,17 @@ Free books by **Keith Charles Johnson**, released into the public domain under [
 
 ---
 
-## Contact
+## App and Contact Info
 
-Questions or comments from readers are welcome: fullstackcomputerscanner@gmail.com
+The Full Stack Computer Scanner app is located at https://sourceforge.net/projects/full-stack-computer-scanner.
+
+Questions or comments from readers are welcome: fullstackcomputerscanner@gmail.com.
 
 ## Support
 
-These books are free and always will be. If you'd like to support my work, donations are most welcome.
+These books are free under Creative Commons Zero (CC0). If you'd like to support my work, donations are most welcome.
 
-Thank you in advance. Best Regards to you and yours, Keith 
+Thank you in advance. Best Regards to you and yours, Keith Johnson, Senior Technical Writer and Software Developer.
 
 **Bitcoin (BTC):** `bc1qz259yr4q89r0669zm9mrvs2trkyw0z4kazzx0n`
 
