@@ -64,9 +64,11 @@ fullstackcomputerscanner@gmail.com
 
 [LinkedIn](https://linkedin.com/in/keithjohnsontechnicalwriter)
 
-[Full Stack Computer Scanner Demo}(https://sourceforge.net/projects/full-stack-computer-scanner)
+[Full Stack Computer Scanner Demo](https://sourceforge.net/projects/full-stack-computer-scanner)
 
 [Full Stack Computer Scanner at Microsoft Store](https://apps.microsoft.com/detail/9nmjtxgkht6r?hl=en-US&gl=US)
 
-Thanks for stopping by. Best regards to you and yours. 
+Thanks for stopping by. 
+
+Best regards to you and yours. 
 
