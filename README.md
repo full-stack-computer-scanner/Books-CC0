@@ -8,8 +8,6 @@ These books represent three decades of work in information technology (1996–20
 
 No sign-up, no paywall, no tracking. Click a title to open the PDF.
 
----
-
 ## Technology-Centered Books
 
 - [101 AI Factoids](101%20AI%20Factoids%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
@@ -42,8 +40,6 @@ No sign-up, no paywall, no tracking. Click a title to open the PDF.
 - [The Voice of Stillness](The%20Voice%20of%20Stillness%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [Trust on the Rocks: Why Good People Are Not Getting Paid](Trust-on-the-Rocks-The-Book-R7-2026-12-15.pdf)
 
----
-
 ## Archive: Full Stack Computer Scanner
 
 Documentation for Full Stack Computer Scanner, a Windows security app I developed. The project has been discontinued and is no longer supported or updated. These files are kept for the record only.
@@ -51,16 +47,9 @@ Documentation for Full Stack Computer Scanner, a Windows security app I develope
 - [Full Stack Computer Scanner v105 PRO — User Guide (English)](Full_Stack_Computer_Scanner_v105_PRO_User_Guide_English.pdf)
 - [FSCS Version 105 PRO — VirusTotal Report](FSCS_Version_105_Pro_PerfectScore_VirusTotal.pdf)
 
----
-
 ## License
 
 Everything in this repository is released under **[CC0 1.0 Universal](LICENSE)**. You may copy, share, print, translate, adapt, and use these books for any purpose, commercial or not, without asking permission. Attribution is appreciated but not required.
-
-## Also Available On
-
-- **archive.org** — search for "Keith Charles Johnson"
-- **Zenodo** — *Cornerstones*
 
 ## About the Author
 
@@ -69,8 +58,6 @@ Keith Charles Johnson is a technical writer, programmer, and quality engineer wi
 As a technical writer, he holds that documentation is one of humanity's most valuable assets: with good documentation, systems and knowledge can be rebuilt from nothing. These books are written in that spirit.
 
 **On authorship:** Each book is conceived, architected, written, and edited by the author. AI tools are used the way an engineer uses an exoskeleton, as assistance, while every decision stays with the author.
-
-**Available for work:** technical writing, documentation, and QA/QC, remote. [View my resume](Keith-Johnson-Resume-2026-12-15.pdf).
 
 ## Contact
 
