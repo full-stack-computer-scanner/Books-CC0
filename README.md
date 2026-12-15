@@ -10,7 +10,7 @@ No sign-up, no paywall, no tracking. Click a title to open the PDF.
 
 ---
 
-## Technology-Centered
+## Technology-Centered-Books
 
 | Title |
 |---|
@@ -25,7 +25,7 @@ No sign-up, no paywall, no tracking. Click a title to open the PDF.
 | [101 Symbolic Logic Concepts](101%20Symbolic%20Logic%20Concepts%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf) |
 | [365 Personal Computer Factoids](365%20Personal%20Computer%20Factoids%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf) |
 
-## Human-Centered
+## Human-Centered-Books
 
 | Title |
 |---|
@@ -36,7 +36,7 @@ No sign-up, no paywall, no tracking. Click a title to open the PDF.
 | [365 Limitless Verbs](365%20Limitless%20Verbs%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf) |
 | [365 OM Meditations](365%20OM%20Meditations%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf) |
 | [365 Stellar Soft Skills](365%20Stellar%20Soft%20Skills%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf) |
-| [Cornerstones](Cornerstones%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf) — four-cornered archetypes across religion, philosophy, and real life |
+| [Cornerstones](Cornerstones%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf) |
 | [The OM Pocket Guide](The%20OM%20Pocket%20Guide%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf) |
 | [The Sayings of Buddha](The%20Sayings%20of%20Buddha%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf) |
 | [The Sayings of Mandukya](The%20Sayings%20of%20Mandukya%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf) |
@@ -48,7 +48,9 @@ No sign-up, no paywall, no tracking. Click a title to open the PDF.
 
 ## Archive: Full Stack Computer Scanner
 
-Documentation for Full Stack Computer Scanner, a Windows security app I developed. The project has been discontinued and is no longer supported or updated. These files are kept for the record only.
+Documentation for Full Stack Computer Scanner, a Windows security app I developed. 
+The project has been discontinued and is no longer supported or updated. 
+These files are kept for the project record only.
 
 - [Full Stack Computer Scanner v105 PRO — User Guide (English)](Full_Stack_Computer_Scanner_v105_PRO_User_Guide_English.pdf)
 - [FSCS Version 105 PRO — VirusTotal Report](FSCS_Version_105_Pro_PerfectScore_VirusTotal.pdf)
@@ -59,18 +61,16 @@ Documentation for Full Stack Computer Scanner, a Windows security app I develope
 
 Everything in this repository is released under **[CC0 1.0 Universal](LICENSE)**. You may copy, share, print, translate, adapt, and use these books for any purpose, commercial or not, without asking permission. Attribution is appreciated but not required.
 
-## Also Available On
-
-- **archive.org** — search for "Keith Charles Johnson"
-- **Zenodo** — *Cornerstones*
-
 ## About the Author
 
-Keith Charles Johnson is a technical writer, programmer, and quality engineer with 30 years of IT experience. He holds a B.S. in Philosophy from Willamette University and an M.S. in Math for Education from Nova Southeastern University.
+Keith Charles Johnson is a technical writer, programmer, and quality engineer with 30 years of IT experience. 
+He holds a B.S. in Philosophy and Logic Studies from Willamette University and an M.S. in Mathematics for Education from Nova Southeastern University.
 
-As a technical writer, he holds that documentation is one of humanity's most valuable assets: with good documentation, systems and knowledge can be rebuilt from nothing. These books are written in that spirit.
+As a technical writer, he holds that documentation is one of humanity's most valuable assets.
+With good documentation, systems and knowledge can be rebuilt from nothing. 
+These books are written in that spirit.
 
-**On authorship:** Each book is conceived, architected, written, and edited by the author. AI tools are used the way an engineer uses an exoskeleton, as assistance, while every decision stays with the author.
+**On authorship:** Each book is conceived, architected, written, and edited by the author. AI tools are used the way an engineer uses an exoskeleton, as assistance, while every decision stays with the author. 
 
 ## Contact
 
@@ -81,5 +81,5 @@ As a technical writer, he holds that documentation is one of humanity's most val
 
 The books are free and always will be. If one of them helped you and you'd like to give back, donations are welcome:
 
-- **Cash App:** computersafety
+- **Cashapp:** computersafety
 - **Venmo:** computersafety
