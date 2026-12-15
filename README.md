@@ -38,7 +38,7 @@ No sign-up, no paywall, no tracking. Click a title to open the PDF.
 - [The Sayings of Plato](The%20Sayings%20of%20Plato%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [The Sayings of Yeshua](The%20Sayings%20of%20Yeshua%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
 - [The Voice of Stillness](The%20Voice%20of%20Stillness%20by%20Keith%20Charles%20Johnson%20CC0%20Public%20Domain.pdf)
-- [Trust on the Rocks: Why Good People Are Not Getting Paid](Trust-on-the-Rocks-The-Book-R7-2026-12-15.pdf)
+- [Trust on the Rocks](Trust-on-the-Rocks-The-Book-R7-2026-12-15.pdf)
 
 ## Archive: Full Stack Computer Scanner
 
