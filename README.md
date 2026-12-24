@@ -64,9 +64,9 @@ To save a file, click its title or link and then use GitHub's download button.
 |---|---|---|---|
 | [**A Sharp Groovin Blues**](A%20Sharp%20Groovin%20Blues%20CC0%20Remix.m4a) | 4:22 | Blues | [Get audio](A%20Sharp%20Groovin%20Blues%20CC0%20Remix.m4a) |
 | [**AH Chant in A**](AH%20Chant%20in%20A%20Key%20CC0.mp3) | 2:42 | A sustained AH chant | [Get audio](AH%20Chant%20in%20A%20Key%20CC0.mp3) |
-| [**Gentle Buddha Meditation**](Gentle%20Buddha%20Meditation%20CC0.mp3) | 3:00 | Quiet meditation | [Get audio](Gentle%20Buddha%20Meditation%20CC0.mp3) |
-| [**Gentle Christ Meditation**](Gentle%20Christ%20Meditation%20CC0.mp3) | 3:00 | Quiet meditation | [Get audio](Gentle%20Christ%20Meditation%20CC0.mp3) |
-| [**Gentle Harmonium Meditation**](Gentle%20Harmonium%20Meditation%20CC0.mp3) | 3:00 | Harmonium | [Get audio](Gentle%20Harmonium%20Meditation%20CC0.mp3) |
+| [**Gentle Buddha Meditation**](Gentle%20Buddha%20Meditation%20CC0.mp3) | 3:00 | Quiet meditation in B | [Get audio](Gentle%20Buddha%20Meditation%20CC0.mp3) |
+| [**Gentle Christ Meditation**](Gentle%20Christ%20Meditation%20CC0.mp3) | 3:00 | Quiet meditation in C | [Get audio](Gentle%20Christ%20Meditation%20CC0.mp3) |
+| [**Gentle Harmonium Meditation**](Gentle%20Harmonium%20Meditation%20CC0.mp3) | 3:00 | Harmonium Relaxation| [Get audio](Gentle%20Harmonium%20Meditation%20CC0.mp3) |
 | [**Gentle Rain, Gentle Thunder Meditation**](Gentle%20Rain%20Gentle%20Thunder%20Meditation%20CC0.mp3) | 3:00 | Rain and distant thunder | [Get audio](Gentle%20Rain%20Gentle%20Thunder%20Meditation%20CC0.mp3) |
 | [**Hallelujah Ascension Meditation**](Hallelujah%20Ascension%20Meditation%20CC0.m4a) | 8:35 | Guitar and Hallelujah chant | [Get audio](Hallelujah%20Ascension%20Meditation%20CC0.m4a) |
 | [**Harmonium in A**](Harmonium%20in%20A%20Key%20CC0.mp3) | 1:08 | A short harmonium piece in the key of A | [Get audio](Harmonium%20in%20A%20Key%20CC0.mp3) |
